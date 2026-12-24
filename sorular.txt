@@ -1,0 +1,13 @@
+Araştırma soruları:
+1-Dünyada en fazla göç alan ülkeler hangileri
+2-Göç hareketleri yıllar içinde nasıl değişmiş?
+3-Küresel krizler veya savaşlar göç trendinde kırılmalara yol açtı mı? (Örn. Türkiye, Suriye, Ürdün, Lübnan özelinde)
+Ülkeler göç alma hacimlerine  göre kaç doğal kümeye ayrılıyor?
+
+Kümeleme modelleriyle ülkeleri sınıflandır.
+Regresyon modelleriyle göçmen sayısını tahmin et.
+R², MAE ve RMSE metrikleriyle tahmin performanslarını karşılaştır.
+
+Dünya genelinde göç artış hızı hangi 5 yıllık dönemde zirve yaptı ve pandemi (2020) bu hızı yavaşlattı mı?
+1990’dan bu yana göçmen stoğu en çok eriyen (tersine göç veya geri dönüş yaşayan) ülkeler hangileri?
+Hangi kıtalar en fazla uluslararası göçmen barındırıyor?
